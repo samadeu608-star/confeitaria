@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doce Nocturna — Alta Confeitaria Artesanal &amp; Chocolateria Autoral</title>
+  <meta name="description" content="Alta confeitaria artesanal: entremets franceses, ganaches de cacau de origem 70%, folhados laminados na manteiga de primeira qualidade e encomendas sob medida." />
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Warm Ambient Right-Side Caramel & Berry Glow -->
+  <div class="ambient-ember" aria-hidden="true"></div>
+
+  <!-- Top Notch Floating Navbar -->
+  <header class="notch-header" id="navbar">
+    <div class="container">
+      <div class="notch-bar">
+        <a href="#hero" class="notch-brand" aria-label="Doce Nocturna Início">
+          <span class="brand-orb" aria-hidden="true"></span>
+          <div class="brand-stack">
+            <span class="brand-name">Doce</span>
+            <span class="brand-sub">Nocturna</span>
+          </div>
+        </a>
+
+        <nav class="notch-nav" aria-label="Navegação Principal">
+          <a href="#cardapio" class="nav-link">Vitrine</a>
+          <a href="#filosofia" class="nav-link">O Atelier</a>
+          <a href="#chocolateria" class="nav-link">Chocolateria</a>
+          <a href="#experiencia" class="nav-link">O Salão</a>
+        </nav>
+
+        <div class="notch-center-emblem" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="#FFF9F2"/>
+            <path d="M12 5.5C9.5 5.5 7.5 7.4 7.5 9.8C7.5 11.4 8.4 12.8 9.8 13.5L9 18.5H15L14.2 13.5C15.6 12.8 16.5 11.4 16.5 9.8C16.5 7.4 14.5 5.5 12 5.5Z" fill="#130D0B"/>
+          </svg>
+        </div>
+
+        <div class="notch-actions">
+          <a href="#encomendas" class="notch-cta-link">fazer encomenda</a>
+          <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu" aria-expanded="false" aria-controls="mobileMenu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Menu Mobile">
+        <a href="#cardapio" class="mobile-link">Vitrine</a>
+        <a href="#filosofia" class="mobile-link">O Atelier</a>
+        <a href="#chocolateria" class="mobile-link">Chocolateria</a>
+        <a href="#experiencia" class="mobile-link">O Salão</a>
+        <a href="#encomendas" class="btn btn--white btn--full mobile-link">fazer encomenda.</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <!-- Left Column -->
+        <div class="hero__content">
+          <h1 class="hero__title hero-stagger">
+            alta confeitaria<br/>
+            esculpida em cacau e ouro
+          </h1>
+
+          <!-- Dual Key Metrics Row -->
+          <div class="hero-metrics hero-stagger">
+            <div class="metric-item">
+              <span class="metric-value">72h</span>
+              <span class="metric-label">laminação &amp; fermentação</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">70%+</span>
+              <span class="metric-label">cacau de origem única</span>
+            </div>
+          </div>
+
+          <p class="hero__subtitle hero-stagger">
+            Bem-vindo ao atelier onde a precisão da pâtisserie francesa encontra favas de baunilha do Cerrado, cacau fino do sul da Bahia, manteiga de primeira qualidade e açúcar caramelizado no ponto exato.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="hero__cta hero-stagger">
+            <a href="#encomendas" class="btn btn--white">fazer encomenda.</a>
+            <a href="#cardapio" class="btn btn--outline">explorar vitrine.</a>
+          </div>
+
+          <!-- Recognition Badges -->
+          <div class="hero-partners hero-stagger">
+            <div class="partner-badge">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.4h7.6l-6.2 4.5 2.4 7.4-6.2-4.5-6.2 4.5 2.4-7.4-6.2-4.5h7.6z"/></svg>
+              <span>Cacau Bean-to-Bar</span>
+            </div>
+            <div class="partner-badge">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg>
+              <span>Baunilha Nativa</span>
+            </div>
+            <div class="partner-badge">
+              <span>Fornadas Diárias</span>
+            </div>
+            <div class="partner-badge">
+              <span>PÂTISSERIE AUTORAL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Flowing Caramel & Berry Ribbons + Photography -->
+        <div class="hero__visual hero-visual-anim">
+          <div class="ribbon-stage">
+            <svg class="flowing-ribbons" viewBox="0 0 600 620" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="ribbonSilk1" x1="120" y1="80" x2="540" y2="540" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFFBEB"/>
+                  <stop offset="22%" stop-color="#F59E0B"/>
+                  <stop offset="55%" stop-color="#E11D48"/>
+                  <stop offset="85%" stop-color="#291714"/>
+                  <stop offset="100%" stop-color="#D97706"/>
+                </linearGradient>
+                <linearGradient id="ribbonSilk2" x1="520" y1="120" x2="140" y2="560" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FDE68A"/>
+                  <stop offset="35%" stop-color="#F59E0B"/>
+                  <stop offset="70%" stop-color="#9F1239"/>
+                  <stop offset="100%" stop-color="#FBBF24"/>
+                </linearGradient>
+                <filter id="caramelBlur" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="14"/>
+                </filter>
+              </defs>
+
+              <path d="M560 110C410 40 240 130 270 270C300 410 520 350 470 210C420 70 150 180 120 380C90 580 390 610 570 500" stroke="url(#ribbonSilk1)" stroke-width="58" stroke-linecap="round" filter="url(#caramelBlur)" opacity="0.55"/>
+              <path d="M560 110C410 40 240 130 270 270C300 410 520 350 470 210C420 70 150 180 120 380C90 580 390 610 570 500" stroke="#1B1210" stroke-width="64" stroke-linecap="round"/>
+              <path d="M560 110C410 40 240 130 270 270C300 410 520 350 470 210C420 70 150 180 120 380C90 580 390 610 570 500" stroke="url(#ribbonSilk1)" stroke-width="46" stroke-linecap="round"/>
+              <path d="M560 110C410 40 240 130 270 270C300 410 520 350 470 210C420 70 150 180 120 380C90 580 390 610 570 500" stroke="#120B0A" stroke-width="26" stroke-linecap="round"/>
+              <path d="M560 110C410 40 240 130 270 270C300 410 520 350 470 210C420 70 150 180 120 380C90 580 390 610 570 500" stroke="url(#ribbonSilk2)" stroke-width="11" stroke-linecap="round"/>
+              <path d="M560 110C410 40 240 130 270 270C300 410 520 350 470 210C420 70 150 180 120 380C90 580 390 610 570 500" stroke="#FFFBEB" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
+            </svg>
+
+            <figure class="hero-dish-card float-core">
+              <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85"
+                alt="Entremet de chocolate intenso 70% com glaçagem espelhada e folha de ouro"
+                loading="eager"
+              />
+              <figcaption>
+                <span class="dish-pill">ASSINATURA • CACAU 70%</span>
+                <strong>Entremet Nocturna &amp; Caramelo Flor de Sal</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="hero-cocktail-card float-node-1">
+              <img
+                src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=450&q=80"
+                alt="Tartelete artesanal de framboesa fresca com creme diplomata"
+                loading="eager"
+              />
+              <figcaption>Tarte Framboesa</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 1: VITRINE INTERATIVA -->
+    <section class="section showcase" id="cardapio">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="eyebrow">VITRINE DO DIA</span>
+          <h2 class="section-title">Texturas equilibradas entre doçura, acidez e torra</h2>
+          <p class="section-desc">
+            Cada criação nasce da combinação de chocolates temperados a mão, cremes aveludados, pralinés crocantes e frutas frescas da estação.
+          </p>
+        </div>
+
+        <!-- 3-Column Interactive Category Tabs -->
+        <div class="showcase-tabs reveal-up" role="tablist" aria-label="Categorias da Vitrine">
+          <button type="button" class="tab-card active" data-tab="0" role="tab" aria-selected="true" aria-controls="showcaseContent">
+            <div class="tab-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v2"/><path d="M12 8v2"/><path d="M17 8v2"/></svg>
+            </div>
+            <h3 class="tab-card__title">Entremets &amp; Bolos</h3>
+            <p class="tab-card__text">Camadas delicadas de biscuit, mousses aeradas, inserções de frutas e glaçagem espelhada.</p>
+          </button>
+
+          <button type="button" class="tab-card" data-tab="1" role="tab" aria-selected="false" aria-controls="showcaseContent">
+            <div class="tab-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="tab-card__title">Viennoiserie &amp; Folhados</h3>
+            <p class="tab-card__text">Massas laminadas em 27 camadas com manteiga extra, assadas a cada manhã.</p>
+          </button>
+
+          <button type="button" class="tab-card" data-tab="2" role="tab" aria-selected="false" aria-controls="showcaseContent">
+            <div class="tab-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><circle cx="8.5" cy="15.5" r="1.5"/><circle cx="15.5" cy="15.5" r="1.5"/></svg>
+            </div>
+            <h3 class="tab-card__title">Bombons &amp; Caixas</h3>
+            <p class="tab-card__text">Coleções pintadas à mão com ganaches de especiarias, caramelo salgado e gianduia.</p>
+          </button>
+        </div>
+
+        <!-- Vitrine Board Window -->
+        <div class="showcase-frame reveal-up">
+          <div class="app-window">
+            <div class="app-window__bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="window-url">Vitrine do Atelier • Chef Pâtissière Clara Monteverde</div>
+              <div class="window-badge">Fornada Fresca</div>
+            </div>
+
+            <div class="app-window__body">
+              <aside class="app-sidebar">
+                <div class="sidebar-group">
+                  <span class="sidebar-label">COLEÇÕES DA VITRINE</span>
+                  <button type="button" class="sidebar-item active" data-tab="0">
+                    <span class="dot dot--orange"></span> Entremets &amp; Tortas
+                  </button>
+                  <button type="button" class="sidebar-item" data-tab="1">
+                    <span class="dot dot--amber"></span> Folhados &amp; Choux
+                  </button>
+                </div>
+                <div class="sidebar-group">
+                  <span class="sidebar-label">GIFT &amp; HARMONIZAÇÃO</span>
+                  <button type="button" class="sidebar-item" data-tab="2">
+                    <span class="dot dot--crimson"></span> Bombons &amp; Macarons
+                  </button>
+                  <button type="button" class="sidebar-item" data-tab="3">
+                    <span class="dot dot--gold"></span> Cafés Especiais &amp; Chás
+                  </button>
+                </div>
+                <div class="sidebar-photo">
+                  <img
+                    src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=500&q=80"
+                    alt="Doces finos finalizados com precisão artesanal"
+                    loading="lazy"
+                  />
+                </div>
+              </aside>
+
+              <div class="app-content" id="showcaseContent" role="tabpanel" aria-live="polite">
+                <div class="app-content__header">
+                  <div>
+                    <h4>Entremets &amp; Tortas Autorais</h4>
+                    <p>Disponíveis em porção individual ou formato inteiro para celebrações</p>
+                  </div>
+                  <span class="status-pill">Coleção de Outono</span>
+                </div>
+                <div class="token-table">
+                  <div class="token-row">
+                    <img class="dish-thumb" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=200&q=80" alt="Entremet Nocturna 70%" loading="lazy" />
+                    <div>
+                      <strong>Entremet Nocturna 70% &amp; Flor de Sal</strong>
+                      <span class="dish-sub">Mousse de cacau intenso, núcleo de caramelo toffee e crocância de feuilletine</span>
+                    </div>
+                    <span class="token-val">R$ 34 / 195</span>
+                    <span class="token-tag">Assinatura</span>
+                  </div>
+                  <div class="token-row">
+                    <img class="dish-thumb" src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=200&q=80" alt="Tartelete Framboesa e Pistache" loading="lazy" />
+                    <div>
+                      <strong>Tartelete Framboesa &amp; Pistache Siciliano</strong>
+                      <span class="dish-sub">Pâte sucrée amanteigada, praliné de pistache torrado e framboesas frescas</span>
+                    </div>
+                    <span class="token-val">R$ 32 / 180</span>
+                    <span class="token-tag">Mais Pedido</span>
+                  </div>
+                  <div class="token-row">
+                    <img class="dish-thumb" src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=200&q=80" alt="Opera de Café Especial" loading="lazy" />
+                    <div>
+                      <strong>Gâteau Opéra de Café Cerrado &amp; Avelã</strong>
+                      <span class="dish-sub">Biscuit joconde embebido em espresso, creme de manteiga e ganache meio amarga</span>
+                    </div>
+                    <span class="token-val">R$ 30 / 175</span>
+                    <span class="token-tag">Clássico</span>
+                  </div>
+                  <div class="token-row">
+                    <img class="dish-thumb" src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=200&q=80" alt="Pavlova de Frutas Vermelhas" loading="lazy" />
+                    <div>
+                      <strong>Pavlova de Baunilha do Cerrado &amp; Hibisco</strong>
+                      <span class="dish-sub">Suspiro crocante por fora e macio por dentro, chantilly de fava e compota ácida</span>
+                    </div>
+                    <span class="token-val">R$ 29 / 165</span>
+                    <span class="token-tag">Sem Glúten</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: O ATELIER & A ORIGEM -->
+    <section class="section pillar" id="filosofia">
+      <div class="container">
+        <div class="pillar-header reveal-up">
+          <span class="eyebrow">O ATELIER &amp; A ORIGEM</span>
+          <h2 class="section-title">Rigor técnico francês com ingredientes brasileiros de terroir</h2>
+          <p class="section-desc">Selecionamos cada insumo diretamente de pequenos produtores: cacau fino premiado, favas de baunilha nativas e laticínios frescos.</p>
+        </div>
+
+        <div class="micro-grid reveal-up">
+          <div class="micro-item">
+            <h4>Cacau Bean-to-Bar</h4>
+            <p>Amêndoas selecionadas de Ilhéus e Medicilândia, torradas e conchadas para notas frutadas e amadeiradas.</p>
+          </div>
+          <div class="micro-item">
+            <h4>Laminação de 72 Horas</h4>
+            <p>Fermentação lenta a frio e dobras precisas garantem alvéolos perfeitos e crocância dourada.</p>
+          </div>
+          <div class="micro-item">
+            <h4>Dulçor Equilibrado</h4>
+            <p>Receitas formuladas com redução de açúcar refinado para realçar o sabor puro das frutas e oleaginosas.</p>
+          </div>
+        </div>
+
+        <div class="bento-grid bento-grid--pillar1">
+          <div class="bento-card reveal-up">
+            <div>
+              <span class="bento-badge">VIENNOISERIE &amp; FORNO</span>
+              <h3>Fornadas quentes às 09h e às 15h</h3>
+              <p>Croissants, pain au chocolat, danishes de frutas da estação e kouign-amann caramelizados.</p>
+            </div>
+            <div class="bento-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+                alt="Croissants artesanais folhados recém-saídos do forno"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="bento-card bento-card--tall reveal-up">
+            <div>
+              <span class="bento-badge">DEGUSTAÇÃO DE CHÁ DA TARDE</span>
+              <h3>Percurso Pâtisserie em 7 etapas</h3>
+              <p>Uma sequência autoral servida em louça artesanal, evoluindo de notas cítricas leves até o cacau intenso.</p>
+            </div>
+            <div class="tasting-list">
+              <div class="tasting-step"><span>01</span> <strong>Financier de Amêndoas</strong> — Manteiga noisette e raspas de limão-siciliano</div>
+              <div class="tasting-step"><span>02</span> <strong>Choux Craquelin</strong> — Creme diplomata de baunilha do Cerrado</div>
+              <div class="tasting-step"><span>03</span> <strong>Tartelete Yuzu &amp; Merengue</strong> — Curd cítrico vibrante e merengue maçaricado</div>
+              <div class="tasting-step"><span>04</span> <strong>Mille-Feuille Caramelo</strong> — Massa folhada invertida e ganache batida</div>
+              <div class="tasting-step"><span>05</span> <strong>Macaron de Framboesa</strong> — Recheio fluido de frutas vermelhas frescas</div>
+              <div class="tasting-step"><span>06</span> <strong>Entremet Nocturna 70%</strong> — Chocolate de origem única e flor de sal</div>
+              <div class="tasting-step"><span>07</span> <strong>Bombom Praliné Avelã</strong> — Crocante caramelizado coberto em ouro comestível</div>
+            </div>
+          </div>
+
+          <div class="bento-card reveal-up">
+            <div>
+              <span class="bento-badge">ENCOMENDAS &amp; EVENTOS</span>
+              <h3>Bolos esculturais &amp; mesas de doces</h3>
+              <p>Projetos exclusivos para casamentos, aniversários e celebrações corporativas com degustação prévia.</p>
+            </div>
+            <div class="bento-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=800&q=80"
+                alt="Bolo artesanal decorado com frutas e flores comestíveis"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: CHOCOLATERIA & CAFÉS ESPECIAIS -->
+    <section class="section pillar" id="chocolateria">
+      <div class="container">
+        <div class="pillar-header reveal-up">
+          <span class="eyebrow">CHOCOLATERIA &amp; SALÃO DE CHÁ</span>
+          <h2 class="section-title">Bombons pintados à mão e extrações especiais</h2>
+          <p class="section-desc">Temperagem precisa em mármore, ganaches sedosas sem conservantes e cafés de microlotes brasileiros.</p>
+        </div>
+
+        <div class="bento-grid bento-grid--pillar2">
+          <div class="bento-card reveal-up">
+            <div>
+              <span class="bento-badge">COLEÇÃO DE BOMBONS</span>
+              <h3>Joias comestíveis em caixas presenteáveis</h3>
+              <p>Caixas com 9, 16 ou 25 unidades assinadas, ideais para presentes corporativos e ocasiões especiais.</p>
+            </div>
+            <div class="bento-photo-wrap bento-photo-wrap--sm">
+              <img
+                src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=800&q=80"
+                alt="Seleção de bombons artesanais de chocolate fino"
+                loading="lazy"
+              />
+            </div>
+            <div class="parser-pills">
+              <span>Caixa 9 Bombons • R$ 78</span>
+              <span>Caixa 16 Bombons • R$ 132</span>
+              <span>Tablete Origem 75% • R$ 46</span>
+              <span>Dragées de Avelã • R$ 54</span>
+            </div>
+          </div>
+
+          <div class="bento-card reveal-up">
+            <div>
+              <span class="bento-badge">BAR DE CAFÉS &amp; INFUSÕES</span>
+              <h3>Harmonização líquida da casa</h3>
+              <p>Grãos especiais torrados semanalmente, métodos filtrados na mesa, matcha cerimonial e chocolate quente espesso.</p>
+            </div>
+            <div class="bento-photo-wrap bento-photo-wrap--sm">
+              <img
+                src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80"
+                alt="Café especial servido com latte art delicada"
+                loading="lazy"
+              />
+            </div>
+            <div class="stack-badges">
+              <div class="stack-chip">Espresso Microlote</div>
+              <div class="stack-chip">V60 Filtrado</div>
+              <div class="stack-chip">Chocolat Chaud 70%</div>
+              <div class="stack-chip">Matcha Uji</div>
+              <div class="stack-chip">Chá Earl Grey</div>
+              <div class="stack-chip">Cold Brew Baunilha</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: O SALÃO & DEPOIMENTOS -->
+    <section class="section pillar" id="experiencia">
+      <div class="container">
+        <div class="pillar-header reveal-up">
+          <span class="eyebrow">O SALÃO &amp; HOSPITALIDADE</span>
+          <h2 class="section-title">Um refúgio acolhedor para pausas doces e celebrações</h2>
+          <p class="section-desc">Vitrine refrigerada sob medida, aroma de manteiga dourada e atendimento dedicado para retirada ou consumo no salão.</p>
+        </div>
+
+        <div class="customers-grid">
+          <article class="customer-card reveal-up">
+            <div class="customer-card__photo">
+              <img
+                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80"
+                alt="Ambiente interno elegante da confeitaria"
+                loading="lazy"
+              />
+            </div>
+            <div class="customer-card__top">
+              <span class="customer-company">Salão de Chá</span>
+              <span class="customer-tag">28 Lugares</span>
+            </div>
+            <p class="customer-card__quote">“O mil-folhas montado na hora com creme de baunilha de verdade e um espresso duplo é o ponto alto da minha semana.”</p>
+            <div class="customer-card__author">
+              <strong>Beatriz Vasconcelos</strong>
+              <span>Cliente Frequente</span>
+            </div>
+          </article>
+
+          <article class="customer-card reveal-up">
+            <div class="customer-card__photo">
+              <img
+                src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=700&q=80"
+                alt="Bolo de celebração servido em evento íntimo"
+                loading="lazy"
+              />
+            </div>
+            <div class="customer-card__top">
+              <span class="customer-company">Eventos &amp; Casamentos</span>
+              <span class="customer-tag">Sob Encomenda</span>
+            </div>
+            <p class="customer-card__quote">“Encomendamos o bolo principal e 200 doces finos para o nosso casamento. Todos os convidados elogiaram a leveza e o sabor.”</p>
+            <div class="customer-card__author">
+              <strong>Camila &amp; Rafael Costa</strong>
+              <span>Noivos</span>
+            </div>
+          </article>
+
+          <article class="customer-card reveal-up">
+            <div class="customer-card__photo">
+              <img
+                src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=700&q=80"
+                alt="Vitrine de doces artesanais e embalagens para presente"
+                loading="lazy"
+              />
+            </div>
+            <div class="customer-card__top">
+              <span class="customer-company">Boutique &amp; Retirada</span>
+              <span class="customer-tag">Embalagem Térmica</span>
+            </div>
+            <p class="customer-card__quote">“As caixas de bombons pintados à mão são impecáveis para presentear clientes importantes. Chegam sempre perfeitas.”</p>
+            <div class="customer-card__author">
+              <strong>Fernando Alencar</strong>
+              <span>Diretor Executivo</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5: ENCOMENDAS & RESERVAS COM PERSISTÊNCIA -->
+    <section class="section cta-section" id="encomendas">
+      <div class="container">
+        <div class="cta-banner reveal-up">
+          <h2>Encomende seu doce ou reserve o chá da tarde</h2>
+          <p>Terça a Domingo, das 09h às 20h. Entregas refrigeradas na capital paulista ou retirada direta no atelier.</p>
+          
+          <form class="reservation-form" id="reservationForm">
+            <div class="form-group">
+              <label for="resName">Nome Completo</label>
+              <input type="text" id="resName" placeholder="Ex.: Mariana Albuquerque" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="resPhone">WhatsApp / Telefone</label>
+              <input type="tel" id="resPhone" placeholder="(11) 99999-9999" required autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="resDate">Data de Entrega / Visita</label>
+              <input type="date" id="resDate" required />
+            </div>
+            <div class="form-group">
+              <label for="resTime">Horário</label>
+              <select id="resTime">
+                <option value="10:30">10:30 — Fornada da Manhã</option>
+                <option value="15:30" selected>15:30 — Chá da Tarde</option>
+                <option value="18:30">18:30 — Retirada Noturna</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="resGuests">Modalidade / Tamanho</label>
+              <select id="resGuests">
+                <option value="2">Chá da Tarde (2 Pessoas)</option>
+                <option value="10">Entremet Inteiro (10 Fatias)</option>
+                <option value="20">Bolo de Celebração (20 Fatias)</option>
+                <option value="50">Kit Festa / Evento (50+ Doces)</option>
+              </select>
+            </div>
+            <div class="form-group form-group--wide">
+              <label for="resNotes">Sabor Desejado ou Observações (opcional)</label>
+              <input type="text" id="resNotes" placeholder="Ex.: Entremet Nocturna 70%, placa de parabéns ou caixa de 16 bombons" />
+            </div>
+            <div class="form-group form-group--submit">
+              <button type="submit" class="btn btn--white btn--full" id="submitReservationBtn">confirmar pedido.</button>
+            </div>
+          </form>
+
+          <!-- Cartão Visual Permanente de Confirmação do Pedido (Persistido no localStorage) -->
+          <div class="reservation-confirmed-card" id="confirmationBox" hidden role="status" aria-live="polite">
+            <div class="confirm-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="confirm-details">
+              <span class="confirm-badge" id="confirmCode">PEDIDO #DN-2026</span>
+              <h3 id="confirmTitle">Encomenda registrada com sucesso!</h3>
+              <p id="confirmMessage">Seu pedido está agendado na nossa cozinha de produção.</p>
+              <span class="confirm-note" id="confirmNote" hidden></span>
+            </div>
+            <div class="confirm-actions">
+              <button type="button" class="btn btn--outline btn--sm" id="editReservationBtn">editar</button>
+              <button type="button" class="btn btn--danger-ghost btn--sm" id="cancelReservationBtn">cancelar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL FLUTUANTE DE CONFIRMAÇÃO DE ENCOMENDA (COM FOCUS TRAP) -->
+  <div class="modal-backdrop" id="reservationModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card" id="modalCard">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Fechar confirmação">&times;</button>
+      <div class="modal-check" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <span class="eyebrow">CONFIRMAÇÃO IMEDIATA</span>
+      <h3 id="modalTitle">Pedido Registrado!</h3>
+      <p class="modal-desc" id="modalText">Sua encomenda foi agendada no atelier Doce Nocturna.</p>
+      
+      <div class="modal-summary" id="modalSummary">
+        <div class="summary-row">
+          <span>Cliente</span>
+          <strong id="summaryName">—</strong>
+        </div>
+        <div class="summary-row">
+          <span>WhatsApp</span>
+          <strong id="summaryPhone">—</strong>
+        </div>
+        <div class="summary-row">
+          <span>Data &amp; Horário</span>
+          <strong id="summaryDateTime">—</strong>
+        </div>
+        <div class="summary-row">
+          <span>Seleção</span>
+          <strong id="summaryGuests">—</strong>
+        </div>
+        <div class="summary-row" id="summaryNotesRow" hidden>
+          <span>Detalhes</span>
+          <strong id="summaryNotes">—</strong>
+        </div>
+        <div class="summary-row">
+          <span>Código</span>
+          <strong id="summaryCode" class="code-highlight">—</strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn--white btn--full" id="modalDoneBtn">concluir.</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="notch-brand">
+          <span class="brand-orb" aria-hidden="true"></span>
+          <div class="brand-stack">
+            <span class="brand-name">Doce</span>
+            <span class="brand-sub">Nocturna</span>
+          </div>
+        </a>
+        <p>Alameda Lorena, 1420 — Jardins, São Paulo • SP</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Confeitaria</h4>
+        <ul>
+          <li><a href="#cardapio">Entremets &amp; Tortas</a></li>
+          <li><a href="#cardapio">Viennoiserie</a></li>
+          <li><a href="#chocolateria">Bombons &amp; Caixas</a></li>
+          <li><a href="#chocolateria">Cafés Especiais</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Horários</h4>
+        <ul>
+          <li><a href="#encomendas">Ter – Sáb: 09h às 20h</a></li>
+          <li><a href="#encomendas">Dom: 09h30 às 18h</a></li>
+          <li><a href="#encomendas">Fornadas: 09h e 15h</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="tel:+551130884420">(11) 3088-4420</a></li>
+          <li><a href="mailto:atelier@docenocturna.com.br">atelier@docenocturna.com.br</a></li>
+          <li><a href="#experiencia">Entrega Refrigerada</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Doce Nocturna Alta Confeitaria. Todos os direitos reservados.</p>
+      <div class="footer__socials">
+        <a href="#hero" aria-label="Instagram da Doce Nocturna">Instagram</a>
+        <a href="#encomendas" aria-label="Localização e Encomendas">Como Chegar</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
